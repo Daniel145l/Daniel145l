@@ -2,7 +2,7 @@
 
 **`Desenvolvedor Front-End`**
 
-Graduando em Engenharia de Software pela Universidade Federal do Ceará, atualmente no 4º semestre. Como desenvolvedor de software, atuo mais efetivamente na área de Front-End, utilizando tecnologias como HTML, CSS, JavaScripit, TypeScript, React JS e Tailwind CSS. 
+Graduado em Engenharia de Software pela Universidade Federal do Ceará. Como desenvolvedor de software, atuo mais efetivamente na área de Front-End, utilizando tecnologias como HTML, CSS, JavaScripit, TypeScript, React JS e Tailwind CSS.
 
 Além da etapa de implementação, onde faço uso das linguagens citadas, possuo interesse em demais focos da Engenharia de Softwares, como processos de desenvolvimento, gerência de times, gerência de configuração e planejamento de projetos.
 
